@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKSHELF</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h1>BOOKSHELF</h1>
+        </div>
+
+        <button id="onReset">Reset Daftar</button>
+    </nav>
+    <main>
+        <div class="container">
+            <div class="container-form">
+                <h2>Masukkan informasi buku mu disini!</h2>
+                <hr><br>
+                <form action="" id="formSaveBooks">
+                    <label for="title">Judul</label>
+                    <input type="username" placeholder="Judul Buku" id="title" required>
+
+                    <label for="author">Penulis</label>
+                    <input type="text" placeholder="Penulis Buku" id="author" required>
+                    <label for="date">Tahun Terbit</label>
+                    <input type="number" min="1000" max="9999" id="year" placeholder="Tahun Terbit" required>
+                    <div class="item-box">
+                        <input type="checkbox" name="readCheck" id="readCheck">
+                        <label for="readCheck" id="readCheck">Klik jika sudah dibaca</label>
+                    </div>
+                    <div class="inputed">
+                        <button id="onSave">Save Books</button>
+                    </div>
+                </form>
+            </div>
+            <section class="list-books">
+
+                <div class="search-content">
+                    <label for="search"><i class="fa-solid fa-magnifying-glass"></i></label>
+                    <input type="search" id="search" placeholder=" Cari buku mu disini.....">
+                </div>
+                <div class="container-item">
+                    <hr>
+                    <h2> Belum Dibaca</h2>
+                    <hr><br>
+                    <div class="list-content" id="unread"></div>
+                </div>
+
+                <div class="container-item">
+                    <hr>
+                    <h2>Selesai dibaca</h2>
+                    <hr><br>
+                    <div class="list-content" id="alreadyRead"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
